@@ -32,7 +32,7 @@ requires-poetry = ">=2.0"
 
 [tool.poetry.group.dev.dependencies]
 pytest = ">=9.2.0"
-tox = ">=4.67.17"
+tox = ">=4.67.21"
 ruff = ">=0.17.6"
 poetry = ">=2.3.4"
 
